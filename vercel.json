@@ -1,0 +1,42 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/career-quiz",
+      "destination": "/career.html"
+    },
+    {
+      "source": "/major-quiz",
+      "destination": "/college.html"
+    },
+    {
+      "source": "/us-city-quiz",
+      "destination": "/city-us.html"
+    },
+    {
+      "source": "/global-city-quiz",
+      "destination": "/city-global.html"
+    },
+    {
+      "source": "/career-guide",
+      "destination": "/career.html"
+    },
+    {
+      "source": "/major-guide",
+      "destination": "/college.html"
+    },
+    {
+      "source": "/us-city-guide",
+      "destination": "/city-us.html"
+    },
+    {
+      "source": "/global-city-guide",
+      "destination": "/city-global.html"
+    },
+    {
+      "source": "/r/:hash",
+      "destination": "/index.html"
+    }
+  ]
+}
